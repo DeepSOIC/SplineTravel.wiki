@@ -15,7 +15,7 @@ When slicing, consider the following:
 
 * If using Slic3r, make sure "Wipe while retracting" is off in printer/extruder settings
 
-* As host program like Repetier-Host might be confused by SplineTravel's output, make sure you use right speed values (set them high ;) ). Changing feedrate in repetier-host is known to be not very compatible with SplineTravel.
+* As host program like Repetier-Host might be confused by SplineTravel's output, make sure you use right speed values (don't be shy, set them high ;) ). Changing feedrate in repetier-host is known to be not very compatible with SplineTravel.
 
 * Travel speed, travel trajectory, retraction and Z-hopping will be overridden by SplineTravel, so it doesn't matter how you set these up.
 
