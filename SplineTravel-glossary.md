@@ -20,4 +20,4 @@ Note that a scientific meaning of the word "jerk" is different: it is a rate of 
 Seam is the point where a loop of extrusion starts and ends. It is usually very apparent on a 3d-printed model if it lies on a smooth surface; it is typical for seams to increase with increasing print speed.
 
 ## Spline
-Spline is a curve with a certain degree of parametric continuity. SplineTravel's aim is to make the whole print process a spline with velocity being a continuous function of time.
+Spline is a piecewise curve with a certain degree of parametric continuity at joints. SplineTravel's aim is to make the whole print process a spline with velocity being a continuous function of time.
