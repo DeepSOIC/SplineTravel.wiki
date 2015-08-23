@@ -24,6 +24,10 @@ When slicing, consider the following:
 ### 3. Process G-code in SplineTravel
 In SplineTravel, put the slicer's output g-code file path into "input", and fill in output field (I recommend you don't overwrite the original, although you can). For example, append "st" to the file name.
 
+Adjust the settings of SplineTravel (manual is to be written later), and hit the Go button. Wait till it finishes (may take a few minutes).
+
+Load the resulting g-code file into print host program (or write it to SD card).
+
 ### 4. Dry run
 Make sure your printer digests SplineTravel's output by running a dry run. It is very likely it won't at first try. If the speed of moves is irregular, make sure you have proper jerk/tessellation settings, or lower acceleration values, or disable retracts, Z-hopping, enable seam concealment.
 
