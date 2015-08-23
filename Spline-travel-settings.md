@@ -30,7 +30,16 @@ Retraction and unretraction process is injected into the travel process, so that
 3. rest until time comes to start unretract
 4. accelerate E motor until half of unretract distance is covered
 5. decelerate E motor, completing the full unretract distance in the process
+
+todo: picture
+
 If retract/unretract doesn't fit into travel time, retraction distance is reduced. If only retract or only unretract is needed (happens when seam concealment is on), and the process doesn't fit in travel time, E acceleration will be increased for that particular move.
 
 ## E acceleration
-This value sets the acceleration of retraction. I
+This value sets the acceleration of retraction. Note that because E curve tessellation and spline travel tessellation are shared, high E acceleration will cause a finer tessellation of travel near enter and exit. This can cause communication choke. On the other hand, higher E acceleration makes retract/unretract quicker, which can reduce the amount of ooze, thus improving print quality.
+
+## E jerk (for retraction)
+This value sets the tessellation of retract/unretract curve, just like "Curve tessellation (jerk)" parameter sets the tessellation of travel move. Note that because E curve tessellation and spline travel tessellation are shared, low E jerk will cause a finer tessellation of travel near enter and exit. Yet, for the same tessellation sharing reasons, very high jerk setting may not influence anything, because the tessellation will never be reduced below one required by travel tessellation settings.
+
+It is recommended to set this to a value slightly below the corresponding jerk value in firmware. If the speed change between adjacent line segments is larger than jerk in firmware, it is likely that firmware will decelerate at the joint.
+
