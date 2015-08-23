@@ -1,3 +1,6 @@
+## E
+E stands for "extruder coordinate". In G-code commands, extrusion value argument is prefixed by "E".
+
 ## Travel move, Travel
 Travel move can be either:
 
