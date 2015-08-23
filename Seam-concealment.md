@@ -3,7 +3,7 @@
 ## Seam concealment
 If this button is down, seam concealment technique will be applied to looped extrusions.
 
-SplineTravel's seam concealment (or seam blending) is a technique for spreading out the seam (the place where perimeter loop ends meet). This is done by doing retraction and unretraction while tracing the loop.
+SplineTravel's seam concealment (or seam blending) is a technique for spreading out the [seam](SplineTravel glossary#seam) (the place where perimeter loop ends meet). This is done by doing retraction and unretraction while tracing the loop.
 
 ![](https://github.com/DeepSOIC/SplineTravel-documentation/blob/master/Pictures/seamconcealment-3d-markup.png)
 
