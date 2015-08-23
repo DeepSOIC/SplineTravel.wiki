@@ -19,7 +19,7 @@ Seam is the point where a loop of extrusion starts and ends. It is usually very 
 Spline is a piecewise curve with a certain degree of parametric continuity at joints. SplineTravel's aim is to make the whole print process a spline with velocity being a continuous function of time.
 
 ## Travel move, Travel
-Traveling is the process of getting into position to begin another [build move](#build-move).
+Traveling is the process of getting extruder into position to begin another [build move](#build-move).
 
 Travel move can be either:
 
