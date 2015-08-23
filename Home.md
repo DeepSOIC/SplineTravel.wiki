@@ -1,2 +1,2 @@
 ## Welcome to the SplineTravel wiki!
-The plan is to write documentation of what each setting of SplineTravel UI does. So far, nothing is ready =)
+For a quick start, [[follow the how-to guide|How to guide]].
