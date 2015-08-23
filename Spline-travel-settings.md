@@ -6,6 +6,21 @@ If "Spline travel" button is down, all travel moves are going to be replaced by 
 The move as the Bezier curve is traced with time put as its parameter. This means that the speed is changing throughout the curve. If required, the speed is artificially limited to not exceed the speed limit setting (thus, speed limit does not affect the shape of the curve). 
 
 ## Speed limit
+In case the spline (generated only taking acceleration limit into acound) has pieces with the speed that exceeds this value, the speed will be limited on these pieces.
+
 ## Acceleration
+Sets the smoothness of the spline. The higher the acceleration, the closer the spline is to a straight-line move. High acceleration values require finer tessellation of the curve, so decreasing it can solve communication choke.
+
 ## Curve tessellation (jerk)
+Sets how fine the spline is approximated with line segments (tessellated). The value sets the maximum speed vector change between adjacent segments. The smaller the value, the more line segments are generated for a spline.
+
+It is recommended to set this to a value slightly below the jerk value in firmware. If the speed change between adjacent line segments is larger than jerk in firmware, it is likely that firmware will decelerate at the joint.
+
 ## Z jerk (for hopping)
+This value controls the amount of Z-hopping. Enter and exit speeds will be modified (Z component specified here will be added). This will raise the middle of the curve by some amount, which depends on the speeds and the length of the spline.
+
+Direct Z hopping is impossible to combine with spline travel, because it requires to come to a complete stop before raising Z.
+
+Set this to a value smaller than Z jerk setting in firmware. Otherwise, the printer will likely decelerate at enter and exit points.
+
+
