@@ -22,8 +22,8 @@ Seam concealment involves the following steps:
 So, the perimeter loop is overdone, and if the loop is small, or retract speed is low, or print speed is high, the perimeter may be looped two and more times in a row.
 
 
-## Retract (under "Travel moves and retraction")
-Amount to retract is set in "Travel moves and retraction" setting group. There is no special retract amount for seam-concealment so far.
+## Retract (under "[[Travel moves and retraction|Travel re generator settings]]")
+Amount to retract is set in "[[Travel moves and retraction|Travel re generator settings]]" setting group. There is no special retract amount for seam-concealment so far.
 
 ## Loop detection tolerance
 This parameter sets how close start and end points of an extrusion loop need to be to consider it a loop. 
@@ -35,5 +35,5 @@ Setting this to a value of about one extrusion width should be good enough for m
 ## Speed of concealed retraction
 This sets the speed of retraction and unretraction that is being done when tracing the extrusion loop. This setting doesn't affect the speed of retraction when traveling.
 
-The higher the speed, the less "overlooping" will happen, and the more confined will be the seam. Hoever, high E speeds may cause printer to stop moving because of E jerk violation, so keeping it below E jerk is a good idea. 
+The higher the speed, the less "overlooping" will happen, and the more confined will be the seam. However, high E speeds may cause printer to stop moving because of [E](SplineTravel glossary#e) [jerk](SplineTravel glossary#jerk) violation, so keeping it below E jerk is a good idea. 
 
