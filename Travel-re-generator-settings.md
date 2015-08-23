@@ -13,7 +13,7 @@ If this button is down, travel moves are going to be replaced with smooth Bezier
 
 You can read about Spline travel settings on a [[dedicated wiki page|Spline travel settings]].
 
-## Straight travel
+## [[Straight travel|Straight travel settings]]
 Conventional travel commands. Note that even in this mode, slicer's travel commands will still be replaced with new ones.
 
 You can read about straight travel settings on a [[dedicated wiki page|Straight travel settings]].
