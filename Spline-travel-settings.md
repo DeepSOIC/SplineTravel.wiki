@@ -17,7 +17,7 @@ Sets how finely the spline is approximated with line segments (tessellated). The
 It is recommended to set this to a value slightly below the jerk value in firmware. If the speed change between adjacent line segments is larger than jerk in firmware, it is likely that firmware will decelerate at the joint.
 
 ## Z jerk (for hopping)
-This value controls the amount of Z-hopping. Enter and exit speeds will be modified (Z component specified here will be added). This will raise the middle of the curve by some amount, which depends on the speeds and the length of the spline.
+This value controls the amount of [Z-hopping](SplineTravel glossary#z-hopping). Enter and exit speeds will be modified (Z component specified here will be added). This will raise the middle of the curve by some amount, which depends on the speeds and the length of the spline.
 
 Direct Z hopping is impossible to combine with spline travel, because it requires to come to a complete stop before raising Z.
 
