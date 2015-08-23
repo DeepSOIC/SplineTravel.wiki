@@ -11,7 +11,7 @@ In case the spline (generated only taking acceleration limit into acound) has pi
 ## Acceleration
 Sets the smoothness of the spline. The higher the acceleration, the closer the spline is to a straight-line move. High acceleration values require finer tessellation of the curve, so decreasing it can solve communication choke.
 
-## Curve tessellation ([jerk](Glossary#Jerk))
+## Curve tessellation ([jerk](SplineTravel glossary#Jerk))
 Sets how finely the spline is approximated with line segments (tessellated). The value sets the maximum speed vector change between adjacent segments. The smaller the value, the more line segments are generated for a spline.
 
 It is recommended to set this to a value slightly below the jerk value in firmware. If the speed change between adjacent line segments is larger than jerk in firmware, it is likely that firmware will decelerate at the joint.
