@@ -25,10 +25,15 @@ Set this to a value smaller than Z jerk setting in firmware. Otherwise, the prin
 
 # Retract curve generator
 Retraction and unretraction process is injected into the travel process, so that the printer doesn't have to stop to do a retract/unretract. Retraction is a five-step process:
+
 1. accelerate E motor until half of retract distance is covered
+
 2. decelerate E motor, completing the full retract distance in the process
+
 3. rest until time comes to start unretract
+
 4. accelerate E motor until half of unretract distance is covered
+
 5. decelerate E motor, completing the full unretract distance in the process
 
 todo: picture
