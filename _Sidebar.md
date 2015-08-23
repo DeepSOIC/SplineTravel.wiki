@@ -3,14 +3,10 @@
 
 [[How to guide]]
 
-Reference
-
-\ \ [[Travel re-generator settings]]
-
-\ \ \ \ [[Spline travel settings]]
-
-\ \ \ \ [[Straight travel settings]]
-
+Reference:<br>
+\ \ [[Travel re-generator settings]]<br>
+\ \ \ \ [[Spline travel settings]]<br>
+\ \ \ \ [[Straight travel settings]]<br>
 \ \ [[Seam concealment]]
 
 [[SplineTravel glossary]]
