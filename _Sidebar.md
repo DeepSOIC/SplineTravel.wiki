@@ -1,3 +1,4 @@
+### SplineTravel documentation pages
 [[Home]]
 
 [[How to guide]]
