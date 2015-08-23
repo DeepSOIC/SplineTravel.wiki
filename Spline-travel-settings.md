@@ -23,4 +23,14 @@ Direct Z hopping is impossible to combine with spline travel, because it require
 
 Set this to a value smaller than Z jerk setting in firmware. Otherwise, the printer will likely decelerate at enter and exit points.
 
+# Retract curve generator
+Retraction and unretraction process is injected into the travel process, so that the printer doesn't have to stop to do a retract/unretract. Retraction is a five-step process:
+1. accelerate E motor until half of retract distance is covered
+2. decelerate E motor, completing the full retract distance in the process
+3. rest until time comes to start unretract
+4. accelerate E motor until half of unretract distance is covered
+5. decelerate E motor, completing the full unretract distance in the process
+If retract/unretract doesn't fit into travel time, retraction distance is reduced. If only retract or only unretract is needed (happens when seam concealment is on), and the process doesn't fit in travel time, E acceleration will be increased for that particular move.
 
+## E acceleration
+This value sets the acceleration of retraction. I
