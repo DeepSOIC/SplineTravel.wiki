@@ -8,8 +8,13 @@ Retracting is going to be generated for all travel moves in the file, except for
 
 Setting retraction to zero will disable retraction completely (again, slicer's retraction commands will be overridden)
 
-## Spline travel
+## [[Spline travel|Spline travel settings]]
 If this button is down, travel moves are going to be replaced with smooth Bezier curves, constructed in order to match the exit speed of previous build move and enter speed of the next build move.
+
+You can read about Spline travel settings on a [[dedicated wiki page|Spline travel settings]].
 
 ## Straight travel
 Conventional travel commands. Note that even in this mode, slicer's travel commands will still be replaced with new ones.
+
+You can read about straight travel settings on a [[dedicated wiki page|Straight travel settings]].
+
