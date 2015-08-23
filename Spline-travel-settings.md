@@ -11,8 +11,8 @@ In case the spline (generated only taking acceleration limit into acound) has pi
 ## Acceleration
 Sets the smoothness of the spline. The higher the acceleration, the closer the spline is to a straight-line move. High acceleration values require finer tessellation of the curve, so decreasing it can solve communication choke.
 
-## Curve tessellation (jerk)
-Sets how fine the spline is approximated with line segments (tessellated). The value sets the maximum speed vector change between adjacent segments. The smaller the value, the more line segments are generated for a spline.
+## Curve tessellation ([[jerk|Glossary#Jerk]])
+Sets how finely the spline is approximated with line segments (tessellated). The value sets the maximum speed vector change between adjacent segments. The smaller the value, the more line segments are generated for a spline.
 
 It is recommended to set this to a value slightly below the jerk value in firmware. If the speed change between adjacent line segments is larger than jerk in firmware, it is likely that firmware will decelerate at the joint.
 
@@ -38,7 +38,7 @@ Retraction and unretraction process is injected into the travel process, so that
 
 todo: picture
 
-If retract/unretract doesn't fit into travel time, retraction distance is reduced. If only retract or only unretract is needed (happens when seam concealment is on), and the process doesn't fit in travel time, E acceleration will be increased for that particular move.
+If retract/unretract doesn't fit into travel time, retraction distance is reduced. If only retract or only unretract is needed (happens when [[seam concealment|Seam concealment]] is on), and the process doesn't fit in travel time, E acceleration will be increased for that particular move.
 
 ## E acceleration
 This value sets the acceleration of retraction. Note that because E curve tessellation and spline travel tessellation are shared, high E acceleration will cause a finer tessellation of travel near enter and exit. This can cause communication choke. On the other hand, higher E acceleration makes retract/unretract quicker, which can reduce the amount of ooze, thus improving print quality.
